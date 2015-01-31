@@ -1,4 +1,4 @@
-Notes from the normalizing line ending in ipy-2.7-maint branch.
+Notes from the line ending normalization in ipy-2.7-maint branch.
 Just in case ...
 
 This is based on instructions from Charles Bailey http://stackoverflow.com/questions/1510798/trying-to-fix-line-endings-with-git-filter-branch-but-having-no-luck/1511273#1511273. Please note, the instructions from github did not work as expected.
